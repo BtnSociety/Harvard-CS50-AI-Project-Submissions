@@ -1,0 +1,6 @@
+gtsrb.zip
+gtsrb/
+venv/
+__pycache__/
+*.keras
+*.h5

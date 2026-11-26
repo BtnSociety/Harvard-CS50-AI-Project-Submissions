@@ -1,0 +1,5 @@
+.idea/
+venv/
+venv312/
+__pycache__/
+*.csv
